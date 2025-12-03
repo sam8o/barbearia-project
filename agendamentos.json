@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1764792810513,
+    "name": "Samuel Cordeiro Santos",
+    "phone": "(96) 66565-4444",
+    "service": "corte",
+    "date": "2025-12-05",
+    "time": "12:30",
+    "notes": "corteeeeeeeeeeeee",
+    "status": "Confirmado",
+    "timestamp": "2025-12-03T20:13:30.513Z"
+  },
+  {
+    "id": 1764792975212,
+    "name": "Segredos do Açaí",
+    "phone": "(65) 65656-5665",
+    "service": "combo",
+    "date": "2025-12-04",
+    "time": "19:00",
+    "notes": "quero um corte muito bonito e social",
+    "status": "Cancelado",
+    "timestamp": "2025-12-03T20:16:15.212Z"
+  },
+  {
+    "id": 1764793159490,
+    "name": "ludimillla freitas xavier ",
+    "phone": "(62) 99367-9534",
+    "service": "premium",
+    "date": "2025-12-20",
+    "time": "09:00",
+    "notes": "é para o meu esposo, eu amo muito eleeee",
+    "status": "Confirmado",
+    "timestamp": "2025-12-03T20:19:19.490Z"
+  },
+  {
+    "id": 1764793638259,
+    "name": "keven Rodrigues",
+    "phone": "(62) 99367-9534",
+    "service": "barba",
+    "date": "2025-12-26",
+    "time": "17:30",
+    "notes": "quero cortarrr o cabeeloooooooooooo",
+    "status": "Confirmado",
+    "timestamp": "2025-12-03T20:27:18.260Z"
+  }
+]
